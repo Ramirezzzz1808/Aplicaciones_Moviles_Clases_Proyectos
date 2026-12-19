@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menuContextInsert"
+        android:icon="@android:drawable/presence_online"
+        android:title="@string/menu_main_submenu_insert"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/menuContextSearch"
+        android:icon="@android:drawable/presence_online"
+        android:title="@string/menu_main_submenu_search"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/menuContextModified"
+        android:icon="@android:drawable/presence_online"
+        android:title="@string/menu_main_submenu_modified"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/menuContextDelete"
+        android:icon="@android:drawable/presence_online"
+        android:title="@string/menu_main_submenu_delete"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/menuContextShowAll"
+        android:icon="@android:drawable/presence_online"
+        android:title="@string/menu_main_submenu_show"
+        app:showAsAction="always" />
+
+</menu>

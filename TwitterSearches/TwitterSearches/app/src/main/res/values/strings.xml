@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Twitter Searches</string>
+    <string name="query_prompt">Escribe tu búsqueda de Twitter/X aquí</string>
+    <string name="tag_prompt">Etiqueta tu búsqueda</string>
+    <string name="save_description">Toca este botón para guardar tu búsqueda etiquetada</string>
+    <string name="tagged_searches">Búsquedas Etiquetadas</string>
+    <string name="search_URL">https://x.com/search?q=</string>
+    <string name="share_edit_delete_title">Compartir, Editar o Eliminar la búsqueda \"%s\"</string>
+    <string name="cancel">Cancelar</string>
+    <string name="share_subject">Búsqueda de X que podría interesarte</string>
+    <string name="share_message">Mira los resultados de esta búsqueda: %s</string>
+    <string name="share_search">Compartir búsqueda a:</string>
+    <string name="confirm_message">¿Seguro que deseas eliminar la búsqueda \"%s\"?</string>
+    <string name="delete">Eliminar</string>
+</resources>

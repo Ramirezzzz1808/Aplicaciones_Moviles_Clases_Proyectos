@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "1nmoS5cBo4c=",
+  "success": true,
+  "projectFilePath": "C:\\Aplicaciones_Moviles\\FLUTTER\\Proyecto\\Ecommerce-main\\backend\\src\\ECommerce.WebApi\\ECommerce.WebApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Antonio\\.nuget\\packages\\microsoft.aspnetcore.identity.entityframeworkcore\\10.0.15\\microsoft.aspnetcore.identity.entityframeworkcore.10.0.15.nupkg.sha512",
+    "C:\\Users\\Antonio\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.13\\microsoft.aspnetcore.openapi.10.0.13.nupkg.sha512",
+    "C:\\Users\\Antonio\\.nuget\\packages\\microsoft.data.sqlite.core\\10.0.15\\microsoft.data.sqlite.core.10.0.15.nupkg.sha512",
+    "C:\\Users\\Antonio\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.15\\microsoft.entityframeworkcore.10.0.15.nupkg.sha512",
+    "C:\\Users\\Antonio\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.15\\microsoft.entityframeworkcore.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\Antonio\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\10.0.15\\microsoft.entityframeworkcore.analyzers.10.0.15.nupkg.sha512",
+    "C:\\Users\\Antonio\\.nuget\\packages\\microsoft.entityframeworkcore.relational\\10.0.15\\microsoft.entityframeworkcore.relational.10.0.15.nupkg.sha512",
+    "C:\\Users\\Antonio\\.nuget\\packages\\microsoft.entityframeworkcore.sqlite\\10.0.15\\microsoft.entityframeworkcore.sqlite.10.0.15.nupkg.sha512",
+    "C:\\Users\\Antonio\\.nuget\\packages\\microsoft.entityframeworkcore.sqlite.core\\10.0.15\\microsoft.entityframeworkcore.sqlite.core.10.0.15.nupkg.sha512",
+    "C:\\Users\\Antonio\\.nuget\\packages\\microsoft.extensions.dependencymodel\\10.0.15\\microsoft.extensions.dependencymodel.10.0.15.nupkg.sha512",
+    "C:\\Users\\Antonio\\.nuget\\packages\\microsoft.openapi\\2.12.2\\microsoft.openapi.2.12.2.nupkg.sha512",
+    "C:\\Users\\Antonio\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\2.1.13\\sqlitepclraw.bundle_e_sqlite3.2.1.13.nupkg.sha512",
+    "C:\\Users\\Antonio\\.nuget\\packages\\sqlitepclraw.core\\2.1.13\\sqlitepclraw.core.2.1.13.nupkg.sha512",
+    "C:\\Users\\Antonio\\.nuget\\packages\\sqlitepclraw.lib.e_sqlite3\\2.1.13\\sqlitepclraw.lib.e_sqlite3.2.1.13.nupkg.sha512",
+    "C:\\Users\\Antonio\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\2.1.13\\sqlitepclraw.provider.e_sqlite3.2.1.13.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">WeatherViewer</string>
+    <string name="api_key">1fd57939768385e2c8a2a46a8191e9d7</string>
+    <string name="web_service_url">https://api.openweathermap.org/data/2.5/forecast?q=</string>
+    <string name="invalid_url">URL inválida</string>
+    <string name="weather_condition_image">Representación gráfica del clima</string>
+    <string name="high_temp">Máx: %s</string>
+    <string name="low_temp">Mín: %s</string>
+    <string name="day_description">%1$s: %2$s</string>
+    <string name="humidity">Humedad: %s</string>
+    <string name="hint_text">Escribe una ciudad (ej. Ambato, Ecuador)</string>
+    <string name="read_error">No se pudieron leer los datos del clima</string>
+    <string name="connect_error">No se pudo conectar a OpenWeatherMap.org</string>
+</resources>

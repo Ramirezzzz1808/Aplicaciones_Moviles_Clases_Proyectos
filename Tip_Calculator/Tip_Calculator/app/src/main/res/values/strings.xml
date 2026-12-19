@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Tip Calculator</string>
+    <string name="tip_percent_default">15%</string>
+    <string name="tip_label">Tip</string>
+    <string name="total_label">Total</string>
+    <string name="default_amount">$0.00</string>
+</resources>

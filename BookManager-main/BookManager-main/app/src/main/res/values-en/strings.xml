@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Book Manager</string>
+
+    <string name="login_title">System Login</string>
+    <string name="username_hint">Enter username</string>
+    <string name="password_hint">Enter password</string>
+    <string name="login_button">Log In</string>
+    <string name="close_button">Close</string>
+    <string name="login_error">Invalid username and/or password</string>
+
+    <string name="book_management_title">Book Management</string>
+    <string name="session_user">User: %1$s</string>
+    <string name="book_code_hint">Code</string>
+    <string name="book_author_hint">Author</string>
+    <string name="book_description_hint">Description</string>
+    <string name="book_price_hint">Price</string>
+
+    <string name="create_book_button">Add Book</string>
+    <string name="search_book_button">Search Book</string>
+    <string name="update_book_button">Update Book</string>
+    <string name="delete_book_button">Delete Book</string>
+    <string name="show_all_books_button">Show All Books</string>
+
+    <string name="book_created">Book added successfully</string>
+    <string name="book_create_error">Could not add the book</string>
+    <string name="book_updated">Book updated successfully</string>
+    <string name="book_update_error">Could not update the book</string>
+    <string name="book_deleted">Book deleted successfully</string>
+    <string name="book_delete_error">Could not delete the book</string>
+    <string name="book_not_found">No book found with that code</string>
+    <string name="code_required">Please enter the code</string>
+    <string name="invalid_code">Invalid code</string>
+    <string name="price_required">Please enter the price</string>
+    <string name="invalid_price">Invalid price</string>
+
+    <string name="textview_code_text">Code</string>
+    <string name="textview_author_text">Author</string>
+    <string name="textview_description_text">Description</string>
+    <string name="textview_price_text">Price</string>
+</resources>

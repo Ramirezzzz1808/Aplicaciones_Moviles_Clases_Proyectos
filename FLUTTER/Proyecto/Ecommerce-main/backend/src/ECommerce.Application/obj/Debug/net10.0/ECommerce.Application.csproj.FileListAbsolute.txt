@@ -1,0 +1,15 @@
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\backend\src\ECommerce.Application\bin\Debug\net10.0\ECommerce.Application.deps.json
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\backend\src\ECommerce.Application\bin\Debug\net10.0\ECommerce.Application.dll
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\backend\src\ECommerce.Application\bin\Debug\net10.0\ECommerce.Application.pdb
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\backend\src\ECommerce.Application\bin\Debug\net10.0\ECommerce.Domain.dll
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\backend\src\ECommerce.Application\bin\Debug\net10.0\ECommerce.Domain.pdb
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\backend\src\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.csproj.AssemblyReference.cache
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\backend\src\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\backend\src\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.AssemblyInfoInputs.cache
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\backend\src\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.AssemblyInfo.cs
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\backend\src\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.csproj.CoreCompileInputs.cache
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\backend\src\ECommerce.Application\obj\Debug\net10.0\ECommerc.670E0CBE.Up2Date
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\backend\src\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.dll
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\backend\src\ECommerce.Application\obj\Debug\net10.0\refint\ECommerce.Application.dll
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\backend\src\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.pdb
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\backend\src\ECommerce.Application\obj\Debug\net10.0\ref\ECommerce.Application.dll

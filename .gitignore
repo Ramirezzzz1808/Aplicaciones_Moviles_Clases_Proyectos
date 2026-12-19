@@ -1,0 +1,31 @@
+# Gradle / Android
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+.idea/
+local.properties
+*.apk
+*.aab
+*.hprof
+.DS_Store
+Thumbs.db
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+.widget_preview/
+**/ephemeral/
+**/Pods/
+**/.symlinks/
+
+# Secretos
+*.jks
+*.keystore
+key.properties
+.env

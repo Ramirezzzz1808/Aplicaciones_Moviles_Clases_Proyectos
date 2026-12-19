@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Administrador de Libros</string>
+
+    <string name="login_title">Ingreso al sistema</string>
+    <string name="username_hint">Usuario</string>
+    <string name="password_hint">Clave</string>
+    <string name="action_login">Ingresar</string>
+    <string name="action_close">Cerrar</string>
+    <string name="message_invalid_credentials">Usuario y/o clave incorrectos</string>
+
+    <string name="book_management_title">Administración de libros</string>
+    <string name="session_user">Usuario: %1$s</string>
+    <string name="session_user_unknown">Usuario no identificado</string>
+    <string name="book_code_hint">Código</string>
+    <string name="book_author_hint">Autor</string>
+    <string name="book_description_hint">Descripción</string>
+    <string name="book_price_hint">Precio</string>
+
+    <string name="action_create_book">Registrar libro</string>
+    <string name="action_search_book">Buscar libro</string>
+    <string name="action_update_book">Modificar libro</string>
+    <string name="action_delete_book">Eliminar libro</string>
+    <string name="action_show_all_books">Mostrar todos</string>
+
+    <string name="book_list_title">Libros registrados</string>
+
+    <string name="message_book_created">Libro registrado</string>
+    <string name="message_book_not_created">No se pudo registrar el libro</string>
+    <string name="message_book_not_found">No existe un libro con ese código</string>
+    <string name="message_book_updated">Libro actualizado</string>
+    <string name="message_book_not_updated">No se pudo actualizar el libro</string>
+    <string name="message_book_deleted">Libro eliminado</string>
+    <string name="message_book_not_deleted">No se pudo eliminar el libro</string>
+    <string name="message_about">Administrador de Libros - Clean Architecture + Hilt</string>
+
+    <string name="validation_code_required">Ingrese el código</string>
+    <string name="validation_code_positive">El código debe ser mayor que cero</string>
+    <string name="validation_code_invalid">Código inválido</string>
+    <string name="validation_author_required">Ingrese el autor</string>
+    <string name="validation_description_required">Ingrese la descripción</string>
+    <string name="validation_price_required">Ingrese el precio</string>
+    <string name="validation_price_invalid">Precio inválido</string>
+
+    <string name="menu_options">Opciones</string>
+    <string name="menu_about">Acerca de…</string>
+</resources>

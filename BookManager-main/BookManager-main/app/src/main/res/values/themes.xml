@@ -1,0 +1,4 @@
+<resources>
+    <style name="Base.Theme.BookManager" parent="Theme.Material3.DayNight.NoActionBar" />
+    <style name="Theme.BookManager" parent="Base.Theme.BookManager" />
+</resources>

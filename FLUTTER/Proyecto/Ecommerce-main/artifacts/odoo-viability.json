@@ -1,0 +1,10 @@
+{
+  "scope": "Odoo JSON-2 real; service product; NOT stock/concurrency or mobile/API validation",
+  "product_id": 1,
+  "order": {
+    "id": 4,
+    "name": "S00004",
+    "state": "sale",
+    "amount_total": 14.38
+  }
+}

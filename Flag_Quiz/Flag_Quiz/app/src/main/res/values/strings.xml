@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Flag Quiz</string>
+
+    <!-- Opciones de cantidad de botones (2, 4, 6, 8) -->
+    <string-array name="choices_options">
+        <item>2 Opciones</item>
+        <item>4 Opciones</item>
+        <item>6 Opciones</item>
+        <item>8 Opciones</item>
+    </string-array>
+
+    <string-array name="choices_values">
+        <item>2</item>
+        <item>4</item>
+        <item>6</item>
+        <item>8</item>
+    </string-array>
+
+    <!-- Lista de regiones basadas en las subcarpetas de assets -->
+    <string-array name="regions_list">
+        <item>Africa</item>
+        <item>Asia</item>
+        <item>Europe</item>
+        <item>North_America</item>
+        <item>Oceania</item>
+        <item>South_America</item>
+    </string-array>
+
+    <string-array name="default_regions">
+        <item>North_America</item>
+    </string-array>
+
+    <string name="question">Pregunta %1$d de %2$d</string>
+
+    <!-- Cadenas requeridas para la lógica del Quiz y AlertDialog -->
+    <string name="incorrect_answer">Incorrect!</string>
+    <string name="reset_quiz">RESET QUIZ</string>
+    <string name="results">%1$d guesses, %2$.2f%% correct</string>
+</resources>

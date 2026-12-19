@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Administrador de Libros</string>
+
+    <string name="login_title">Ingreso al sistema</string>
+    <string name="username_hint">Ingrese el usuario</string>
+    <string name="password_hint">Ingrese la clave</string>
+    <string name="login_button">Ingresar</string>
+    <string name="close_button">Cerrar</string>
+    <string name="login_error">Usuario y/o clave incorrectos</string>
+
+    <string name="book_management_title">Administración de libros</string>
+    <string name="session_user">Usuario: %1$s</string>
+    <string name="book_code_hint">Código</string>
+    <string name="book_author_hint">Autor</string>
+    <string name="book_description_hint">Descripción</string>
+    <string name="book_price_hint">Precio</string>
+
+    <string name="create_book_button">Registrar libro</string>
+    <string name="search_book_button">Buscar libro</string>
+    <string name="update_book_button">Actualizar libro</string>
+    <string name="delete_book_button">Eliminar libro</string>
+    <string name="show_all_books_button">Mostrar todos los libros</string>
+
+    <string name="book_created">Libro registrado</string>
+    <string name="book_create_error">No se pudo registrar el libro</string>
+    <string name="book_updated">Libro actualizado</string>
+    <string name="book_update_error">No se pudo actualizar el libro</string>
+    <string name="book_deleted">Libro eliminado</string>
+    <string name="book_delete_error">No se pudo eliminar el libro</string>
+    <string name="book_not_found">No existe un libro con ese código</string>
+    <string name="code_required">Ingrese el código</string>
+    <string name="invalid_code">El código no es válido</string>
+    <string name="price_required">Ingrese el precio</string>
+    <string name="invalid_price">El precio no es válido</string>
+
+    <string name="textview_code_text">Código</string>
+    <string name="textview_author_text">Autor</string>
+    <string name="textview_description_text">Descripción</string>
+    <string name="textview_price_text">Precio</string>
+</resources>

@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">App_002</string>
+    <string name="textview_title_text">Pantalla de Ingreso</string>
+    <string name="action_settings">Settings</string>
+    <!--Textview -->
+    <string name="textviwe_title_text">Ingreso al sistema</string>
+    <string name="textview_user_text">Ingreso el usuario:</string>
+    <string name="textview_password_text">Ingreso la clave:"</string>
+
+    <!-- Editext-->
+    <string name="editext_user_hint">Ingrese el usuario:</string>
+    <string name="edittext_password_hint">Ingrese la clave:</string>
+
+    <!-- buttons-->
+    <string name="button_ok_text">Aceptar</string>
+
+    <!-- Para la activity: FourActivity -->
+
+    <string name="textview_titleactivity_text">Mantenimiento: Libros</string>
+    <string name="button_browser_text">Navegador</string>
+    <string name="edittext_code_hint">Codigo</string>
+    <string name="edittext_author_hint">Autor</string>
+    <string name="edittext_description_hint">Descripcion</string>
+    <string name="edittext_price_hint">Precio</string>
+
+    <string name="button_insert_text">Insertar</string>
+    <string name="button_search_text">Buscar</string>
+    <string name="button_modified_text">Modificar</string>
+    <string name="button_delete_text">Borrar</string>
+
+    <string name="button_showlall_text">Mostrar todos</string>
+
+
+    <string name="textview_code_text">code</string>
+    <string name="textview_author_text">author</string>
+    <string name="textview_description_text">description</string>
+    <string name="textview_price_text">price</string>
+</resources>

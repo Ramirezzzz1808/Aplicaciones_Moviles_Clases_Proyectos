@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.Tip_Calculator" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Personalización de colores principales si deseas -->
+        <item name="colorPrimary">#1E88E5</item>
+        <item name="colorPrimaryDark">#1565C0</item>
+        <item name="colorAccent">#FF9800</item>
+    </style>
+</resources>

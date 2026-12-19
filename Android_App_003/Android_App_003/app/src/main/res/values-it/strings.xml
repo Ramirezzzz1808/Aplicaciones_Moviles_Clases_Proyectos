@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Primo progetto su Android</string>
+    <string name="textview_title_text">Accesso al sistema</string>
+    <string name="edittext_user_hint">Inserisci il nome utente</string>
+    <string name="edittext_password_hint">Inserisci il tasto</string>
+    <string name="button_ok_text">Accettare</string>
+    <string name="button_close_text">Vicino</string>
+
+    <!--    Para la activity: SecondActivity-->
+    <string name="textview_titleactivity_text">Mantemiento: Libros</string>
+    <string name="button_browser_text">Navegador</string>
+    <string name="edittext_code_hint">Código</string>
+    <string name="edittext_author_hint">Autor</string>
+    <string name="edittext_description_hint">Descripción</string>
+    <string name="edittext_price_hint">Precio</string>
+
+    <string name="button_insert_text">Insertar</string>
+    <string name="button_search_text">Buscar</string>
+    <string name="button_modified_text">Modificar</string>
+    <string name="button_delete_text">Borrar</string>
+    <string name="button_showlall_text">Mostrar todos</string>
+
+    <!--    Para la activity: ThirdActivity-->
+    <string name="textview_code_text">code</string>
+    <string name="textview_author_text">author</string>
+    <string name="textview_description_text">decription</string>
+    <string name="textview_price_text">price</string>
+
+    <!--    Para el menu de la activity: SecondActivity-->
+    <string name="menu_main_about">Acerca de...</string>
+    <string name="menu_main_reports">Reportes</string>
+    <string name="menu_main_options">Opciones</string>
+
+    <string name="menu_main_submenu_insert">Insertar</string>
+    <string name="menu_main_submenu_search">Buscar</string>
+    <string name="menu_main_submenu_modified">Modificar</string>
+    <string name="menu_main_submenu_delete">Borrar</string>
+    <string name="menu_main_submenu_show">Mostrar todos</string>
+
+    <string name="menu_main_submenu_code">Por codigo</string>
+    <string name="menu_main_submenu_author">Por Autor</string>
+    <string name="menu_main_submenu_description">Descripcion</string>
+    <string name="menu_main_submenu_price">Precio</string>
+</resources>

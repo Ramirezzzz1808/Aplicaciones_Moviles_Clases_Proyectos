@@ -1,0 +1,11 @@
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\artifacts\dotnet-gallery\bin\ECommerce.Domain\debug\ECommerce.Domain.deps.json
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\artifacts\dotnet-gallery\bin\ECommerce.Domain\debug\ECommerce.Domain.dll
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\artifacts\dotnet-gallery\bin\ECommerce.Domain\debug\ECommerce.Domain.pdb
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\artifacts\dotnet-gallery\obj\ECommerce.Domain\debug\ECommerce.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\artifacts\dotnet-gallery\obj\ECommerce.Domain\debug\ECommerce.Domain.AssemblyInfoInputs.cache
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\artifacts\dotnet-gallery\obj\ECommerce.Domain\debug\ECommerce.Domain.AssemblyInfo.cs
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\artifacts\dotnet-gallery\obj\ECommerce.Domain\debug\ECommerce.Domain.csproj.CoreCompileInputs.cache
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\artifacts\dotnet-gallery\obj\ECommerce.Domain\debug\ECommerce.Domain.dll
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\artifacts\dotnet-gallery\obj\ECommerce.Domain\debug\refint\ECommerce.Domain.dll
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\artifacts\dotnet-gallery\obj\ECommerce.Domain\debug\ECommerce.Domain.pdb
+C:\Aplicaciones_Moviles\FLUTTER\Proyecto\Ecommerce-main\artifacts\dotnet-gallery\obj\ECommerce.Domain\debug\ref\ECommerce.Domain.dll

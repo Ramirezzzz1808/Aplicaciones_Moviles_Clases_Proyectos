@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menuOptions"
+        android:title="@string/menu_options"
+        app:showAsAction="ifRoom|withText">
+        <menu>
+            <item
+                android:id="@+id/menuCreateBook"
+                android:title="@string/action_create_book" />
+            <item
+                android:id="@+id/menuSearchBook"
+                android:title="@string/action_search_book" />
+            <item
+                android:id="@+id/menuUpdateBook"
+                android:title="@string/action_update_book" />
+            <item
+                android:id="@+id/menuDeleteBook"
+                android:title="@string/action_delete_book" />
+            <item
+                android:id="@+id/menuShowAllBooks"
+                android:title="@string/action_show_all_books" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/menuAbout"
+        android:title="@string/menu_about"
+        app:showAsAction="ifRoom" />
+</menu>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Doodlz</string>
+
+    <!-- Acciones del Menú -->
+    <string name="action_color">Color</string>
+    <string name="action_line_width">Ancho de línea</string>
+    <string name="action_delete">Borrar</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_print">Imprimir</string>
+
+    <!-- Diálogo de Color -->
+    <string name="title_color_dialog">Elegir Color</string>
+    <string name="line_alpha">Opacidad (Alpha)</string>
+    <string name="line_red">Rojo</string>
+    <string name="line_green">Verde</string>
+    <string name="line_blue">Azul</string>
+    <string name="button_set_color">Establecer Color</string>
+
+    <!-- Diálogo de Grosor de Línea -->
+    <string name="title_line_width_dialog">Grosor de Línea</string>
+    <string name="button_set_line_width">Establecer Grosor</string>
+
+    <!-- Diálogo de Borrado -->
+    <string name="message_erase">¿Desea borrar el dibujo actual?</string>
+    <string name="button_erase">Borrar</string>
+
+    <!-- Mensajes de Toast y Permisos -->
+    <string name="message_saved">Imagen guardada en la Galería</string>
+    <string name="message_error_saving">Error al guardar la imagen</string>
+    <string name="message_cannot_print">El dispositivo no soporta impresión</string>
+    <string name="permission_explanation">Se requiere permiso de almacenamiento para guardar la imagen en el dispositivo.</string>
+
+
+
+</resources>

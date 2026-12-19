@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Address_Book_App</string>
+    <string name="title_contacts">Contactos</string>
+    <string name="title_add_contact">Agregar contacto</string>
+    <string name="title_edit_contact">Editar contacto</string>
+
+    <!-- Campos del formulario -->
+    <string name="hint_name">Nombre</string>
+    <string name="hint_phone">Teléfono</string>
+    <string name="hint_email">Correo electrónico</string>
+    <string name="hint_street">Calle</string>
+    <string name="hint_city">Ciudad</string>
+    <string name="hint_state">Estado / Provincia</string>
+    <string name="hint_zip">Código Postal</string>
+    <string name="error_name_empty">El campo Nombre es obligatorio</string>
+
+    <!-- Menús y Acciones -->
+    <string name="action_add">Agregar</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_save">Guardar</string>
+
+    <!-- Diálogos de Confirmación -->
+    <string name="confirm_title">Confirmar eliminación</string>
+    <string name="confirm_message">¿Estás seguro de que deseas eliminar este contacto?</string>
+    <string name="button_delete">Eliminar</string>
+    <string name="button_cancel">Cancelar</string>
+</resources>

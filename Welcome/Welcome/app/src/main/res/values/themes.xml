@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema Base con ActionBar -->
+    <style name="Base.Theme.Welcome" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Color azul idéntico a la imagen (#3F51B5) -->
+        <item name="colorPrimary">#3F51B5</item>
+        <item name="colorPrimaryDark">#303F9F</item>
+    </style>
+
+    <style name="Theme.Welcome" parent="Base.Theme.Welcome" />
+</resources>

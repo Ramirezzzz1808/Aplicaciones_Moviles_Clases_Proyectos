@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menuOptions"
+        android:icon="@android:drawable/btn_star_big_on"
+        android:title="@string/menu_main_options"
+        app:showAsAction="always|withText" >
+
+        <menu>
+            <item
+                android:id="@+id/menuSubmenuInsert"
+                android:icon="@android:drawable/presence_online"
+                android:title="@string/menu_main_submenu_insert"
+                app:showAsAction="always" />
+            <item
+                android:id="@+id/menuSubmenuSearch"
+                android:icon="@android:drawable/presence_online"
+                android:title="@string/menu_main_submenu_search"
+                app:showAsAction="always" />
+            <item
+                android:id="@+id/menuSubmenuModified"
+                android:icon="@android:drawable/presence_online"
+                android:title="@string/menu_main_submenu_modified"
+                app:showAsAction="always" />
+            <item
+                android:id="@+id/menuSubmenuDelete"
+                android:icon="@android:drawable/presence_online"
+                android:title="@string/menu_main_submenu_delete"
+                app:showAsAction="always" />
+            <item
+                android:id="@+id/menuSubmenuShowAll"
+                android:icon="@android:drawable/presence_online"
+                android:title="@string/menu_main_submenu_show"
+                app:showAsAction="always" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/menuReports"
+        android:icon="@android:drawable/presence_online"
+        android:title="@string/menu_main_reports"
+        app:showAsAction="always|withText" >
+        <menu>
+            <item
+                android:id="@+id/menuSubmenuCode"
+                android:icon="@android:drawable/presence_online"
+                android:title="@string/menu_main_submenu_code"
+                app:showAsAction="always" />
+            <item
+                android:id="@+id/menuSubmenuAuthor"
+                android:icon="@android:drawable/presence_online"
+                android:title="@string/menu_main_submenu_author"
+                app:showAsAction="always" />
+            <item
+                android:id="@+id/menuSubmenuDescription"
+                android:icon="@android:drawable/presence_online"
+                android:title="@string/menu_main_submenu_description"
+                app:showAsAction="always" />
+            <item
+                android:id="@+id/menuSubmenuPrice"
+                android:icon="@android:drawable/presence_online"
+                android:title="@string/menu_main_submenu_price"
+                app:showAsAction="always" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/menuAbout"
+        android:icon="@android:drawable/presence_online"
+        android:title="@string/menu_main_about"
+        app:showAsAction="always|withText" />
+
+</menu>

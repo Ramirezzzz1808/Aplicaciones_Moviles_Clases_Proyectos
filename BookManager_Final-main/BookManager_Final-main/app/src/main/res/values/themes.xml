@@ -1,0 +1,6 @@
+<resources>
+    <style name="Base.Theme.BookManager" parent="Theme.Material3.DayNight">
+    </style>
+
+    <style name="Theme.BookManager" parent="Base.Theme.BookManager" />
+</resources>
